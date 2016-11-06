@@ -1,4 +1,3 @@
-#Used technologies#
 **Front-end** <br />
   1) Angular 2 - SPA framework <br />
   2) SCSS - CSS preprocessor <br />
