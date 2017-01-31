@@ -2,7 +2,7 @@
   1) Angular 2 - SPA framework <br />
   2) SCSS - CSS preprocessor <br />
   3) Bootstrap 3 - UI Framework <br />
-  4) Brunch - Build tool <br />
+  4) Webpack - Module builder <br />
   5) TypeScript language for Angular 2 <br />
   6) OpenLayers 3 - Mapping framework <br />
 
